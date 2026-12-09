@@ -275,6 +275,10 @@ a{text-decoration:none}
 .of-12-wrap::after{transform:scaleX(1);transition:none}
 .of-24{opacity:1;max-width:260px;transform:none;margin-left:6px;transition:none}
 }
+
+.wa-pulse{background-color:#25D366 !important;box-shadow:0 0 0 0 rgba(37,211,102,0.5),0 8px 28px rgba(37,211,102,0.28);animation:waPulse 2.4s ease-in-out infinite}
+@keyframes waPulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,0.45),0 8px 28px rgba(37,211,102,0.25);filter:brightness(1)}50%{box-shadow:0 0 0 12px rgba(37,211,102,0),0 10px 36px rgba(37,211,102,0.45);filter:brightness(1.06)}}
+@media (prefers-reduced-motion: reduce){.wa-pulse{animation:none}}
 </style>
 
 <!-- Facebook Pixel Code -->
@@ -332,8 +336,8 @@ fbq('track', 'PageView');
 
 <div style="display: flex; align-items: stretch; max-width: 520px">
 <div style="flex: 1 1 0; text-align: center; padding: 8px 8px; display: flex; flex-direction: column; gap: 4px">
-<span style="font-size: 24px; font-weight: 500; color: #EE6535">INÍCIO</span>
-<span style="font-size: 13px; letter-spacing: 0.06em; color: rgba(255,255,255,0.75)">IMEDIATO</span>
+<span style="font-size: 24px; font-weight: 500; color: #EE6535">LISTA DE</span>
+<span style="font-size: 13px; letter-spacing: 0.06em; color: rgba(255,255,255,0.75)">ESPERA</span>
 </div>
 <div style="flex: 1 1 0; text-align: center; padding: 8px 8px; border-left: 1px solid rgba(238,101,53,0.5); display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 24px; font-weight: 500; color: #EE6535">AULAS</span>
@@ -345,7 +349,7 @@ fbq('track', 'PageView');
 </div>
 </div>
 
-<a class="cta-pulse" href="https://checkout.thebank.com.br/7517299358646747136?src=pg-vendas-black" style="display: flex; align-items: center; justify-content: center; min-height: 60px; max-width: 520px; box-sizing: border-box; border-radius: 12px; background-color: #EE6535; color: #0A0A0A; font-size: 18px; font-weight: 800; letter-spacing: 0.05em">QUERO ME MATRICULAR</a>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 520px"><p style="margin: 0; padding: 12px 16px; border-radius: 12px; background-color: rgba(238,101,53,0.12); border: 1px solid rgba(238,101,53,0.45); font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.92)"><strong style="color: #EE6535">Matrículas encerradas:</strong> as inscrições para a escola estão fechadas no momento. Toque no botão abaixo para falar com o suporte e entrar na lista de espera.</p><a class="wa-pulse" href="https://wa.me/551131970897?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Escola%20Natureza%20Filos%C3%B3fica%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; width: 100%; box-sizing: border-box; border-radius: 12px; background-color: #25D366; color: #0A0A0A; font-size: 17px; font-weight: 800; letter-spacing: 0.04em; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z" fill="#0A0A0A"/><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#25D366"/></svg>FALAR COM O SUPORTE NO WHATSAPP</a></div>
 </div>
 </section>
 </main>
@@ -574,9 +578,7 @@ fbq('track', 'PageView');
 
 </div>
 
-<div id="matricula" class="rv-item rv-d1" style="display: flex; justify-content: center; width: 100%; padding-top: 8px">
-<a class="cta-pulse" href="https://checkout.thebank.com.br/7517299358646747136?src=pg-vendas-black" style="display: flex; align-items: center; justify-content: center; min-height: 60px; width: 100%; max-width: 520px; box-sizing: border-box; border-radius: 12px; background-color: #EE6535; color: #0A0A0A; font-size: 18px; font-weight: 800; letter-spacing: 0.05em; text-decoration: none">QUERO ME MATRICULAR</a>
-</div>
+<div id="matricula" class="rv-item rv-d1" style="display: flex; flex-direction: column; align-items: center; gap: 12px; width: 100%; padding-top: 8px; text-align: center"><p style="margin: 0; max-width: 520px; font-size: 15px; line-height: 1.5; color: rgba(255,255,255,0.85)"><strong style="color: #EE6535">Matrículas encerradas:</strong> toque abaixo para falar com o suporte e entrar na lista de espera.</p><a class="wa-pulse" href="https://wa.me/551131970897?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Escola%20Natureza%20Filos%C3%B3fica%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; width: 100%; max-width: 520px; box-sizing: border-box; border-radius: 12px; background-color: #25D366; color: #0A0A0A; font-size: 17px; font-weight: 800; letter-spacing: 0.04em; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z" fill="#0A0A0A"/><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#25D366"/></svg>FALAR COM O SUPORTE NO WHATSAPP</a></div>
 </section>
 </div>
 </div>
@@ -756,9 +758,10 @@ fbq('track', 'PageView');
 </div>
 </div>
 
-<div class="rv-item" style="width: 100%; max-width: 440px; margin-top: 10px; display: flex; flex-direction: column; align-items: center; gap: 10px">
-<a class="cta-pulse" href="https://checkout.thebank.com.br/7517299358646747136?src=pg-vendas-black" style="display: flex; align-items: center; justify-content: center; width: 100%; min-height: 60px; box-sizing: border-box; border-radius: 12px; background-color: #EE6535; color: #0A0A0A; font-size: 18px; font-weight: 800; letter-spacing: 0.05em; text-decoration: none">QUERO ME MATRICULAR</a>
-<span style="font-size: 13px; color: rgba(255,255,255,0.72)">12x de R$ 69,70 | Garantia dupla | 24 meses de acesso</span>
+<div class="rv-item" style="width: 100%; max-width: 460px; margin-top: 10px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.85)"><strong style="color: #EE6535">Matrículas encerradas:</strong> fale com o suporte para entrar na lista de espera.</p>
+<a class="wa-pulse" href="https://wa.me/551131970897?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Escola%20Natureza%20Filos%C3%B3fica%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 60px; box-sizing: border-box; border-radius: 12px; background-color: #25D366; color: #0A0A0A; font-size: 17px; font-weight: 800; letter-spacing: 0.04em; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z" fill="#0A0A0A"/><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#25D366"/></svg>FALAR COM O SUPORTE NO WHATSAPP</a>
+<span style="font-size: 13px; color: rgba(255,255,255,0.72)">Lista de espera | Garantia dupla | 24 meses de acesso</span>
 </div>
 
 </div>
@@ -798,13 +801,13 @@ fbq('track', 'PageView');
 <div id="of-bonus-ano" class="rv-item" style="transition-delay: 1.25s; display: flex; align-items: center; gap: 14px; padding: 14px 12px; margin-top: 6px; border-radius: 16px; background-color: rgba(238,101,53,0.16); border: 1px solid #EE6535"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true" style="flex: none"><circle cx="13" cy="13" r="11.5" stroke="#EE6535" stroke-width="1.5"/><path d="M8 13.5 L11.5 17 L18 9.5" stroke="#EE6535" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="of-item" style="font-size: 18px; line-height: 1.3; font-weight: 700">+ 1 ano extra de acesso (total de 24 meses)</span></div>
 
 <div class="rv-item" style="transition-delay: 1.45s; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 26px 0 22px; text-align: center">
-<span style="font-size: 12px; letter-spacing: 0.18em; font-weight: 700; color: rgba(255,255,255,0.82)">2 ANOS DE ACESSO + BÔNUS EM 12X DE</span>
-<span class="of-price" style="font-family: 'Playfair Display', Georgia, serif; font-size: 68px; line-height: 1; color: #EE6535">R$ 69,70</span>
-<span style="font-size: 14px; color: rgba(255,255,255,0.6)">ou R$ 697 à vista</span>
+<span style="display: inline-block; padding: 5px 12px; border-radius: 999px; background-color: rgba(238,101,53,0.16); border: 1px solid rgba(238,101,53,0.55); font-size: 11px; letter-spacing: 0.16em; font-weight: 800; color: #EE6535">MATRÍCULAS ENCERRADAS</span>
+<span class="of-price" style="font-family: 'Playfair Display', Georgia, serif; font-size: 56px; line-height: 1.05; color: rgba(238,101,53,0.55); text-decoration: line-through; text-decoration-thickness: 2px">R$ ??,??</span>
+<span style="font-size: 15px; line-height: 1.5; max-width: 420px; color: rgba(255,255,255,0.85)">As matrículas para a Escola Natureza Filosófica estão encerradas no momento. Toque no botão abaixo para falar com o suporte e entrar na lista de espera.</span>
 </div>
 
-<a class="cta-pulse rv-item" href="https://checkout.thebank.com.br/7517299358646747136?src=pg-vendas-black" style="display: flex; align-items: center; justify-content: center; width: 100%; min-height: 60px; box-sizing: border-box; border-radius: 12px; background-color: #EE6535; color: #0A0A0A; font-size: 18px; font-weight: 800; letter-spacing: 0.05em; text-decoration: none">QUERO ME MATRICULAR</a>
-<div class="rv-item" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 20px; padding-top: 18px"><span style="display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: rgba(255,255,255,0.72)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style="flex: none"><rect x="3" y="7" width="10" height="7" rx="1.5" stroke="#EE6535" stroke-width="1.4"/><path d="M5.5 7 V5 a2.5 2.5 0 0 1 5 0 V7" stroke="#EE6535" stroke-width="1.4"/></svg>Compra segura</span><span style="display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: rgba(255,255,255,0.72)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style="flex: none"><path d="M9 1.5 L3.5 9 H8 L7 14.5 L12.5 7 H8 Z" stroke="#EE6535" stroke-width="1.4" stroke-linejoin="round"/></svg>Acesso imediato</span><span style="display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: rgba(255,255,255,0.72)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style="flex: none"><rect x="1.5" y="3.5" width="13" height="9" rx="1.5" stroke="#EE6535" stroke-width="1.4"/><path d="M1.5 6.5 H14.5" stroke="#EE6535" stroke-width="1.4"/></svg>Parcele em até 12x</span></div>
+<a class="wa-pulse rv-item" href="https://wa.me/551131970897?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Escola%20Natureza%20Filos%C3%B3fica%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 60px; box-sizing: border-box; border-radius: 12px; background-color: #25D366; color: #0A0A0A; font-size: 17px; font-weight: 800; letter-spacing: 0.04em; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z" fill="#0A0A0A"/><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#25D366"/></svg>FALAR COM O SUPORTE NO WHATSAPP</a>
+<div class="rv-item" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 20px; padding-top: 18px"><span style="display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: rgba(255,255,255,0.72)">Atendimento direto no WhatsApp</span><span style="display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: rgba(255,255,255,0.72)">Lista de espera para próxima turma</span></div>
 
 </div>
 
@@ -856,8 +859,9 @@ fbq('track', 'PageView');
 
 </div>
 
-<a class="cta-pulse rv-item" href="https://checkout.thebank.com.br/7517299358646747136?src=pg-vendas-black" style="display: flex; align-items: center; justify-content: center; width: 100%; max-width: 520px; min-height: 60px; margin-top: 8px; box-sizing: border-box; border-radius: 12px; background-color: #EE6535; color: #0A0A0A; font-size: 18px; font-weight: 800; letter-spacing: 0.05em; text-decoration: none">QUERO ME MATRICULAR</a>
-<span class="rv-item" style="font-size: 13px; color: #5E3F2F">12x de R$ 69,70 | Garantia dupla | 24 meses de acesso</span>
+<p class="rv-item" style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #3B2A20"><strong>Matrículas encerradas:</strong> toque abaixo para falar com o suporte e entrar na lista de espera.</p>
+<a class="wa-pulse rv-item" href="https://wa.me/551131970897?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Escola%20Natureza%20Filos%C3%B3fica%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 520px; min-height: 60px; box-sizing: border-box; border-radius: 12px; background-color: #25D366; color: #0A0A0A; font-size: 17px; font-weight: 800; letter-spacing: 0.04em; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z" fill="#0A0A0A"/><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#25D366"/></svg>FALAR COM O SUPORTE NO WHATSAPP</a>
+<span class="rv-item" style="font-size: 13px; color: #5E3F2F">Lista de espera | Garantia dupla | 24 meses de acesso</span>
 
 </section>
 </div>
@@ -901,7 +905,7 @@ fbq('track', 'PageView');
 <div class="rv-item" style="transition-delay: 0.24s; border-bottom: 1px solid rgba(10,10,10,0.14)">
 <button type="button" class="fq-q" data-fq="5" aria-expanded="false"><span style="flex: 1; min-width: 0">Por quanto tempo tenho acesso e quando posso começar?</span><span class="fq-ic" data-fqi="5" style=""><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2 V16 M2 9 H16" stroke="#A9561F" stroke-width="1.8" stroke-linecap="round"/></svg></span></button>
 <div data-fqa="5" style="display:none">
-<p class="fq-a" style="margin: 0; padding: 0 44px 22px 0; font-size: 16px; line-height: 1.65; color: #3B2A20">Você tem 24 meses (2 anos) de acesso. O início é imediato, logo após a matrícula, e todo o conteúdo é 100% online.</p>
+<p class="fq-a" style="margin: 0; padding: 0 44px 22px 0; font-size: 16px; line-height: 1.65; color: #3B2A20">Você tem 24 meses (2 anos) de acesso após a matrícula. No momento, as matrículas estão encerradas — fale com o suporte no WhatsApp para entrar na lista de espera da próxima turma. Todo o conteúdo é 100% online.</p>
 </div>
 </div>
 <div class="rv-item" style="transition-delay: 0.30s; border-bottom: 1px solid rgba(10,10,10,0.14)">
@@ -913,7 +917,7 @@ fbq('track', 'PageView');
 <div class="rv-item" style="transition-delay: 0.36s; border-bottom: 1px solid rgba(10,10,10,0.14)">
 <button type="button" class="fq-q" data-fq="7" aria-expanded="false"><span style="flex: 1; min-width: 0">Qual o valor e como posso pagar?</span><span class="fq-ic" data-fqi="7" style=""><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2 V16 M2 9 H16" stroke="#A9561F" stroke-width="1.8" stroke-linecap="round"/></svg></span></button>
 <div data-fqa="7" style="display:none">
-<p class="fq-a" style="margin: 0; padding: 0 44px 22px 0; font-size: 16px; line-height: 1.65; color: #3B2A20">O investimento é de 12x de R$ 69,70 ou R$ 697 à vista, com acesso por 24 meses (2 anos) e todos os bônus exclusivos da Oferta Black.</p>
+<p class="fq-a" style="margin: 0; padding: 0 44px 22px 0; font-size: 16px; line-height: 1.65; color: #3B2A20">No momento, as matrículas para a escola estão encerradas. As condições de valor e pagamento são passadas na abertura da próxima turma — toque no botão do WhatsApp para falar com o suporte e entrar na lista de espera.</p>
 </div>
 </div>
 <div class="rv-item" style="transition-delay: 0.42s; border-bottom: 1px solid rgba(10,10,10,0.14)">
@@ -996,13 +1000,6 @@ function fqRender(){
 }
 document.querySelectorAll('[data-fq]').forEach(function(b){b.addEventListener('click',function(){var n=+b.getAttribute('data-fq');fqSel=(fqSel===n)?0:n;fqRender()})});
 fqRender();
-// Checkout: preserva UTMs mantendo src=pg-vendas-black
-if(window.location.search){
- var sp=new URLSearchParams(window.location.search);
- document.querySelectorAll('a[href*="checkout.thebank.com.br"]').forEach(function(a){
-  try{var u=new URL(a.href);sp.forEach(function(v,k){if(k!=='src')u.searchParams.set(k,v)});a.href=u.toString()}catch(e){}
- });
-}
 })();
 </script>
 </body>
